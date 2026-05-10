@@ -177,7 +177,7 @@ const particles = [
             </a>
 
             <a
-              href="https://tiktok.com/"
+              href="https://www.tiktok.com/@dammy_lolar?"
               target="_blank"
               rel="noopener noreferrer"
               className="w-16 h-16 rounded-full bg-pink-600 text-white flex items-center justify-center text-2xl hover:scale-110 transition"
@@ -186,7 +186,7 @@ const particles = [
             </a>
 
             <a
-              href="https://wa.me/2340000000000"
+              href="https://wa.me/2349012609079?text=Hello%20👋"
               target="_blank"
               rel="noopener noreferrer"
               className="w-16 h-16 rounded-full bg-pink-600 text-white flex items-center justify-center text-2xl hover:scale-110 transition"

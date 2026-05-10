@@ -69,9 +69,14 @@ export default function Navbar() {
 
         <FaWhatsapp className="cursor-pointer hover:scale-125 transition" />
 
-        <button className="ml-2 px-5 py-2 rounded-full bg-pink-600 text-white font-bold hover:scale-105 transition">
-          Order Now
-        </button>
+       <a
+  href="https://wa.me/2349012609079?text=Hello%20👋%20my%20name%20is%20_____%20I%20want%20to%20place%20an%20order%20for%20your%20parfait%20and%20snacks.%20Please%20assist%20me%20🙏"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="ml-2 px-5 py-2 rounded-full bg-pink-600 text-white font-bold hover:scale-105 transition inline-block"
+>
+  Order Now
+</a>
 
       </div>
 
